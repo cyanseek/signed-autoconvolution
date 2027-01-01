@@ -1,5 +1,7 @@
 # Lean proof of the upper bound
 
+For the independent one-sided lower bound $111/92$, see [the finite harmonic test](HARMONICS.md).
+
 `LeapsInBounds.Proofs.SignedPatch.upper` proves this precise Leaps in Bounds statement.
 
 ```lean

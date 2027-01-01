@@ -14,7 +14,7 @@ The improvement over [Pantano's witness](https://github.com/Jallocates/autoconvo
 
 On the lower side, [a one-frequency transfer](transfer/) gives the candidate $180000000/134999999$. It relies on Tomar’s published nested certificate. Our exact checks cover the new finite inequalities and the header of part 000. Independent verification of all 2,048 parts is outside those checks.
 
-We also give a [single-file lower proof of $68/59$](lean/LOWER.md). It proves a weaker lower bound than Tomar’s $4/3$ and uses no external proof data.
+Our [finite harmonic test](lean/HARMONICS.md) improves the earlier [short Lean bound of $68/59$](lean/LOWER.md) to $111/92$. It proves a strict one-sided inequality for every admissible input. This single-file proof uses no external certificate. Tomar’s $4/3$ remains stronger.
 
 ## Verify
 

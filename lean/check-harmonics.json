@@ -1,0 +1,18 @@
+[
+  {
+    "id": "signed-autoconvolution-supremum-lower-111over92",
+    "statementModule": "LeapsInBounds.Statements.Autocorrelation",
+    "statement": "LeapsInBounds.SignedAutoconvolutionSupremum.RadicalLowerBound",
+    "args": [
+      [
+        [
+          111,
+          1
+        ]
+      ],
+      92
+    ],
+    "proofModule": "LeapsInBounds.Proofs.SignedHarmonics",
+    "theorem": "LeapsInBounds.Proofs.SignedHarmonics.lower"
+  }
+]
