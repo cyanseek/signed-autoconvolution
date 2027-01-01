@@ -10,7 +10,9 @@ $$
 
 The improvement over [Pantano's witness](https://github.com/Jallocates/autoconvolution-lean-records/tree/ecea4f5bcae6ea2e6465f82987ab4fb96da6aaef/1d) is about $1.34855 \times 10^{-15}$. The optimal value remains open. This is a self-archived computational bound pending independent review.
 
-[Lean 4.36.0 proof and replay](lean/README.md) · [Verification record](lean/result.json)
+[Lean upper proof and replay](lean/README.md) · [Kernel results](lean/result.json) · [GMP and NTT run log](replay-output.txt)
+
+We also give a [single-file lower proof of $68/59$](lean/LOWER.md). It proves a weaker lower bound than Tomar’s $4/3$ and uses no external proof data.
 
 ## Verify
 

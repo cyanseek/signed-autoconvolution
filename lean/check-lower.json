@@ -1,0 +1,18 @@
+[
+  {
+    "id": "signed-autoconvolution-supremum-lower-68over59",
+    "statementModule": "LeapsInBounds.Statements.Autocorrelation",
+    "statement": "LeapsInBounds.SignedAutoconvolutionSupremum.RadicalLowerBound",
+    "args": [
+      [
+        [
+          68,
+          1
+        ]
+      ],
+      59
+    ],
+    "proofModule": "LeapsInBounds.Proofs.SignedContour",
+    "theorem": "LeapsInBounds.Proofs.SignedContour.lower"
+  }
+]
