@@ -11,6 +11,8 @@ This is about $9.466\cdot10^{-9}$ above the [Arifuddin candidate](https://github
 
 **Dependency.** This is an unrefereed extension of [Tejasvi Singh Tomar, Theorem 1.3, Section 6 and Appendix B](https://hexagonmath.org/pdf/2611.00395v1). We rely on the reported validation and geometry of Tomar's nested certificate with 2,048 parts. The numerical lower bound $4/3$ by itself would be insufficient. In particular, we take the common tiles and tube tolerance, absence of pinned values and the stated primary arc widths for all N arcs as inputs from the v13 construction. We authenticated part 000 and the header. We have not rerun all the parts. Our [short Lean proof of $68/59$](../lean/LOWER.md) does not prove this stronger result.
 
+[Lean checks of the analytical estimates](LEAN.md) cover the local replacement, mass bounds and primary localization. The complete transfer argument below is a written proof with an external input.
+
 ## Reproduce the finite checks
 
 Run `python3 -I verify.py` in this directory. Only Python's standard library is needed. [verify.py](verify.py) checks all 256 arc intervals, ten rectangles crossed with twelve bands, the arithmetic allowances and nine negative controls. It uses integers and rational numbers throughout. The mathematical argument below explains the reduction to these tests.
