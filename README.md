@@ -10,6 +10,8 @@ $$
 
 The improvement over [Pantano's witness](https://github.com/Jallocates/autoconvolution-lean-records/tree/ecea4f5bcae6ea2e6465f82987ab4fb96da6aaef/1d) is about $1.34855 \times 10^{-15}$. The optimal value remains open. This is a self-archived computational bound pending independent review.
 
+[Lean 4.36.0 proof and replay](lean/README.md) · [Verification record](lean/result.json)
+
 ## Verify
 
 Use Python 3.10 or later, a little-endian system, GCC with `__int128` and the GMP development package. Both checks use integers throughout. Allow about 600 MB of temporary storage and a few GB of RAM.
@@ -62,4 +64,4 @@ The last term accounts for changing the mass. We swept rows with $M-|C_k|<7\cdot
 
 ## Attribution and review status
 
-The starting heights are from [Jason Pantano, 27 December 2026](https://doi.org/10.5281/zenodo.25672440), distributed under [the original MIT license](LICENSE-Pan). Pantano refined [Peter Seelman's construction](https://github.com/Aspect5/teorth-certificates/tree/d8a4994157dad6bcf79aab190815129fef6f3cca/1d-signed-autoconvolution), which builds on the NW, Tir and Du rows in the [constant's history](https://teorth.github.io/optimizationproblems/constants/1d.html). The patch and the verification programs here were prepared with OpenAI Codex (GPT-6.3 Astra). Search, computation and writing were automated at the account holder's request. No human review of the new bound or independent third-party replay is claimed. Pantano's Lean proof covers the starting witness.
+The starting heights are from [Jason Pantano, 27 December 2026](https://doi.org/10.5281/zenodo.25672440), distributed under [the original MIT license](LICENSE-Pan). Pantano refined [Peter Seelman's construction](https://github.com/Aspect5/teorth-certificates/tree/d8a4994157dad6bcf79aab190815129fef6f3cca/1d-signed-autoconvolution), which builds on the NW, Tir and Du rows in the [constant's history](https://teorth.github.io/optimizationproblems/constants/1d.html). The patch and the verification programs here were prepared with OpenAI Codex (GPT-6.3 Astra). Search, computation and writing were automated at the account holder's request. No human review of the new bound or independent third-party replay is claimed. The new upper bound passed a local replay with the Leaps in Bounds kernel checker. The Lean directory credits the prior formalization.

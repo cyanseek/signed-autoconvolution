@@ -1,0 +1,22 @@
+{
+  "date_utc": "2027-01-01",
+  "lean_version": "4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "leaps_revision": "7c96bcf6f46e820d05b8f51c9a97bb727fdd3ba6",
+  "input_commit": "1301dffbe177900fd814e78aefb81d583b6bc6f4",
+  "input_sha256": "d2634e40b56c6897e84a3af11242a045d6fdaf000bf78873d8a716d7a9236557",
+  "top_source_sha256": "157c722d32e4439a5be58469699d20734fe2ceefe3f9e9415c0937ef5eeb71a4",
+  "checker_sha256_normalized_lf": "671b5b0594e0d254be960607d185eff8048f878e5aa616d1b549fec0649978dd",
+  "checker_sha256_run_crlf": "1e74904ca0dce60ac48f2b5f34ceb3bd9233dccd674761504bba1cb2ab521ae4",
+  "compilation": {
+    "data_modules": 64,
+    "input_blocks": 8,
+    "output_blocks": 16,
+    "theorem": "LeapsInBounds.Proofs.SignedPatch.upper"
+  },
+  "command": "lean -j1 --run check_lean.lean check.json",
+  "exit_code": 0,
+  "stdout": {},
+  "peak_rss_kib": 19472068,
+  "elapsed_seconds": 317.65
+}

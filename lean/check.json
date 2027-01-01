@@ -1,0 +1,18 @@
+[
+  {
+    "id": "signed-autoconvolution-supremum-SignedPatch",
+    "statementModule": "LeapsInBounds.Statements.Autocorrelation",
+    "statement": "LeapsInBounds.SignedAutoconvolutionSupremum.RadicalUpperBound",
+    "args": [
+      [
+        [
+          18338341157974129131866728620629924249600,
+          1
+        ]
+      ],
+      12635806950703098094294178781836968439721
+    ],
+    "proofModule": "LeapsInBounds.Proofs.SignedPatch",
+    "theorem": "LeapsInBounds.Proofs.SignedPatch.upper"
+  }
+]
