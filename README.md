@@ -12,6 +12,8 @@ The improvement over [Pantano's witness](https://github.com/Jallocates/autoconvo
 
 [Lean upper proof and replay](lean/README.md) · [Kernel results](lean/result.json) · [GMP and NTT run log](replay-output.txt)
 
+On the lower side, [a one-frequency transfer](transfer/) gives the candidate $180000000/134999999$. It relies on Tomar’s published nested certificate. Our exact checks cover the new finite inequalities and the header of part 000. Independent verification of all 2,048 parts is outside those checks.
+
 We also give a [single-file lower proof of $68/59$](lean/LOWER.md). It proves a weaker lower bound than Tomar’s $4/3$ and uses no external proof data.
 
 ## Verify
